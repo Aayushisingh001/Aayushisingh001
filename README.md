@@ -1,55 +1,48 @@
-# Hi, I'm Aayushi Singh 👋
+# Aayushi Singh
 
-### B.Tech CSE Student | Cybersecurity Enthusiast | Aspiring Security Analyst
+**Computer Science & Engineering Undergraduate**
 
----
+Cybersecurity | Software Development | AI & Automation
 
 ## About Me
 
-- 🎓 Pursuing B.Tech in Computer Science and Engineering at DIATM.
-- 🛡️ Interested in Cybersecurity, Ethical Hacking and Defensive Security.
-- 💻 Learning Python, Java, C and Linux.
-- 🔍 Exploring threat detection, network security and security automation.
-- 🚀 Building practical projects to strengthen my technical skills.
+I am pursuing a B.Tech in Computer Science and Engineering at DIATM, with an interest in cybersecurity, software development and emerging technologies.
 
-## Technical Skills
+I focus on building practical, privacy-conscious applications while developing my technical and problem-solving skills.
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge)
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
+## Technical Toolkit
 
-## Featured Project
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square)
+![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![HTML](https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS](https://img.shields.io/badge/CSS-1572B6?style=flat-square&logo=css3)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
 
-### 🛡️ SentinelX
+## Featured Projects
 
-A SIEM-inspired cybersecurity dashboard featuring:
+| Project | Description |
+| --- | --- |
+| [NexusGuard](https://github.com/Aayushisingh001/NexusGuard) | Privacy-first security investigation prototype with event correlation, threat analysis and incident reporting. |
+| [RedVector](https://github.com/Aayushisingh001/RedVector) | Cybersecurity intelligence and simulation lab for security learning. |
+| [SafeAura](https://github.com/Aayushisingh001/SafeAura) | Digital safety toolkit focused on scam detection and personal privacy. |
+| [SentinelX](https://github.com/Aayushisingh001/SentinelX) | SIEM-inspired dashboard for authentication log analysis, suspicious activity detection and file integrity verification. |
 
-- Authentication log analysis
-- Suspicious login detection
-- Security analytics
-- SHA-256 file integrity verification
+## Areas of Interest
 
-[Source Code](https://github.com/Aayushisingh001/SentinelX) | [Live Demo](https://sentinelx-aayushi.streamlit.app)
+- Cybersecurity & Defensive Security
+- Software Engineering & Web Development
+- Artificial Intelligence & Automation
+- Digital Forensics & Threat Analysis
+- Privacy-focused Application Development
 
-## Currently Exploring
+## Connect
 
-- Security Operations Centre (SOC)
-- Network Security
-- Ethical Hacking
-- Digital Forensics
-- Security Automation
-
-## GitHub Statistics
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Aayushisingh001&show_icons=true&theme=tokyonight)
-
-## Connect With Me
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aayushi-singh-9449a5435/)
+[LinkedIn](https://www.linkedin.com/in/aayushi-singh-9449a5435/) · [GitHub Repositories](https://github.com/Aayushisingh001?tab=repositories)
 
 ---
 
-*Learn. Build. Secure. Evolve.*
+*Learning continuously. Building purposefully.*
