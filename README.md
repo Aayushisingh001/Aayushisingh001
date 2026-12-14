@@ -26,10 +26,16 @@ I focus on building practical, privacy-conscious applications while developing m
 
 | Project | Description |
 | --- | --- |
-| [NexusGuard](https://github.com/Aayushisingh001/NexusGuard) | Privacy-first security investigation prototype with event correlation, threat analysis and incident reporting. |
-| [RedVector](https://github.com/Aayushisingh001/RedVector) | Cybersecurity intelligence and simulation lab for security learning. |
-| [SafeAura](https://github.com/Aayushisingh001/SafeAura) | Digital safety toolkit focused on scam detection and personal privacy. |
-| [SentinelX](https://github.com/Aayushisingh001/SentinelX) | SIEM-inspired dashboard for authentication log analysis, suspicious activity detection and file integrity verification. |
+| [Kavachra](https://github.com/Aayushisingh001/Kavachra) | Privacy-first sensitive information detection and text redaction workspace. |
+| [Vidyora](https://github.com/Aayushisingh001/Vidyora) | Document intelligence and adaptive learning workspace. |
+| [NexusGuard](https://github.com/Aayushisingh001/NexusGuard) | Security investigation, threat analysis and incident reporting. |
+| [RedVector](https://github.com/Aayushisingh001/RedVector) | Interactive cybersecurity simulation and risk analysis lab. |
+| [SafeAura](https://github.com/Aayushisingh001/SafeAura) | Digital safety, scam detection and personal privacy toolkit. |
+| [SentinelX](https://github.com/Aayushisingh001/SentinelX) | SIEM-inspired security analytics and file integrity verification. |
+
+[Explore my portfolio and applications](https://aayushisingh001.github.io/)
+
+
 
 ## Areas of Interest
 
