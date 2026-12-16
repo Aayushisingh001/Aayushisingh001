@@ -26,6 +26,7 @@ I focus on building practical, privacy-conscious applications while developing m
 
 | Project | Description |
 | --- | --- |
+| [PhaseShift](https://github.com/Aayushisingh001/PhaseShift) | Interactive virtual matter laboratory with offline support. [Live App](https://aayushisingh001.github.io/PhaseShift/) |
 | [Kavachra](https://github.com/Aayushisingh001/Kavachra) | Privacy-first sensitive information detection and text redaction workspace. |
 | [Vidyora](https://github.com/Aayushisingh001/Vidyora) | Document intelligence and adaptive learning workspace. |
 | [NexusGuard](https://github.com/Aayushisingh001/NexusGuard) | Security investigation, threat analysis and incident reporting. |
