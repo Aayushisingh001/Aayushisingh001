@@ -26,6 +26,7 @@ I focus on building practical, privacy-conscious applications while developing m
 
 | Project | Description |
 | --- | --- |
+| [EmergentX](https://github.com/Aayushisingh001/EmergentX) | Interactive cellular automata and complex systems laboratory. [Live App](https://aayushisingh001.github.io/EmergentX/) |
 | [QubitLens](https://github.com/Aayushisingh001/QubitLens) | Interactive two-qubit quantum circuit simulator exploring entanglement and interference. [Live App](https://aayushisingh001.github.io/QubitLens/) |
 | [SpectraLens](https://github.com/Aayushisingh001/SpectraLens) | Interactive optics and spectroscopy laboratory. [Live App](https://aayushisingh001.github.io/SpectraLens/) |
 | [PhaseShift](https://github.com/Aayushisingh001/PhaseShift) | Interactive virtual matter laboratory with offline support. [Live App](https://aayushisingh001.github.io/PhaseShift/) |
